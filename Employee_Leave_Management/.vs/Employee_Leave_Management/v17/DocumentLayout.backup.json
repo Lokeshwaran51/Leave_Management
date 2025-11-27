@@ -1,0 +1,340 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AngularProjects\\Employee_Leave_Management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\controllers\\leaverequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\controllers\\leaverequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\views\\leaverequest\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\views\\leaverequest\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\data\\entity\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\data\\entity\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\data\\context\\userdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\data\\context\\userdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\views\\leaverequest\\createleaverequest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\views\\leaverequest\\createleaverequest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\data\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\data\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\models\\leaverequestviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\models\\leaverequestviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\data\\entity\\leavebalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\data\\entity\\leavebalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\data\\entity\\leavetypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\data\\entity\\leavetypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\models\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\models\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\data\\entity\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\data\\entity\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\data\\entity\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\data\\entity\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|d:\\angularprojects\\employee_leave_management\\employee_leave_management\\migrations\\20251125075804_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46300850-29C9-40F6-A155-71F5D7C0B80D}|Employee_Leave_Management\\Employee_Leave_Management.csproj|solutionrelative:employee_leave_management\\migrations\\20251125075804_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LeaveRequestController.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Controllers\\LeaveRequestController.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Controllers\\LeaveRequestController.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Controllers\\LeaveRequestController.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Controllers\\LeaveRequestController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAwwAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:10:01.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserDbContext.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Context\\UserDbContext.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Data\\Context\\UserDbContext.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Context\\UserDbContext.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Data\\Context\\UserDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:17:56.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Entity\\User.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Data\\Entity\\User.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Entity\\User.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Data\\Entity\\User.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:24:06.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Program.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Program.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Program.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvwsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:18:22.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateLeaveRequest.cshtml",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Views\\LeaveRequest\\CreateLeaveRequest.cshtml",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Views\\LeaveRequest\\CreateLeaveRequest.cshtml",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Views\\LeaveRequest\\CreateLeaveRequest.cshtml",
+              "RelativeToolTip": "Employee_Leave_Management\\Views\\LeaveRequest\\CreateLeaveRequest.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T08:47:59.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Views\\LeaveRequest\\Index.cshtml",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Views\\LeaveRequest\\Index.cshtml",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Views\\LeaveRequest\\Index.cshtml",
+              "RelativeToolTip": "Employee_Leave_Management\\Views\\LeaveRequest\\Index.cshtml",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAGoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T07:12:30.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Entity\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Data\\Entity\\LeaveRequest.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Entity\\LeaveRequest.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Data\\Entity\\LeaveRequest.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwB4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:59:41.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LeaveBalance.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Entity\\LeaveBalance.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Data\\Entity\\LeaveBalance.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Entity\\LeaveBalance.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Data\\Entity\\LeaveBalance.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:00:22.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LeaveRequestViewModel.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Models\\LeaveRequestViewModel.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Models\\LeaveRequestViewModel.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Models\\LeaveRequestViewModel.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Models\\LeaveRequestViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:09:00.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Services\\AuthService.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Services\\AuthService.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Services\\AuthService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAArwB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:14:49.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAADgvycAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:07:19.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LeaveTypes.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Entity\\LeaveTypes.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Data\\Entity\\LeaveTypes.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Entity\\LeaveTypes.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Data\\Entity\\LeaveTypes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:59:02.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\appsettings.json",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\appsettings.json",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\appsettings.json",
+              "RelativeToolTip": "Employee_Leave_Management\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T06:16:15.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Models\\LoginViewModel.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:46:49.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Models\\UserDto.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Models\\UserDto.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Models\\UserDto.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Models\\UserDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:08:00.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20251125075804_second.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Migrations\\20251125075804_second.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Migrations\\20251125075804_second.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Migrations\\20251125075804_second.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Migrations\\20251125075804_second.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:58:04.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Entity\\Notification.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Data\\Entity\\Notification.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Entity\\Notification.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Data\\Entity\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:00:46.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Entity\\AuditLog.cs",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Data\\Entity\\AuditLog.cs",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Data\\Entity\\AuditLog.cs",
+              "RelativeToolTip": "Employee_Leave_Management\\Data\\Entity\\AuditLog.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:01:06.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Views\\User\\Login.cshtml",
+              "RelativeDocumentMoniker": "Employee_Leave_Management\\Views\\User\\Login.cshtml",
+              "ToolTip": "D:\\AngularProjects\\Employee_Leave_Management\\Employee_Leave_Management\\Views\\User\\Login.cshtml",
+              "RelativeToolTip": "Employee_Leave_Management\\Views\\User\\Login.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T06:30:54.615Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+﻿@model Employee_Leave_Management.Models.LoginViewModel
+
+@{
+    ViewBag.Title = "Login";
+    Layout = null;  
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Login - Employee Leave Management</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+
+<body style="background: #f4f4f4;">
+    <div class="container d-flex justify-content-center align-items-center" style="min-height:100vh;">
+        <div class="card shadow p-4" style="width: 350px;">
+
+            <h3 class="text-center mb-3">Login</h3>
+            <hr />
+
+            @using (Html.BeginForm("Login", "User", FormMethod.Post))
+            {
+                @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+                <!-- Email -->
+                <div class="mb-3">
+                    @Html.LabelFor(m => m.Email)
+                    @Html.TextBoxFor(m => m.Email, new { @class = "form-control", placeholder = "Enter email", required = "required", data_val_required = "Email is required" })
+                    @Html.ValidationMessageFor(m => m.Email, "", new { @class = "text-danger" })
+                </div>
+
+                <!-- Password -->
+                <div class="mb-3">
+                    @Html.LabelFor(m => m.Password)
+                    @Html.PasswordFor(m => m.Password, new { @class = "form-control", placeholder = "Enter password", required = "required", data_val_required = "Password is required" })
+                    @Html.ValidationMessageFor(m => m.Password, "", new { @class = "text-danger" })
+                </div>
+
+                <!-- Submit -->
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-primary">Sign In</button>
+                </div>
+
+                <div class="text-center mt-3">
+                    <a href="#">Forgot Password?</a>
+                </div>
+            }
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

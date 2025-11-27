@@ -1,0 +1,148 @@
+﻿@model Employee_Leave_Management.Models.LeaveRequestViewModel
+
+<div class="container mt-4">
+
+    <!-- HEADER -->
+    <div class="d-flex justify-content-between">
+        <h3>Employee Leave Management</h3>
+        <div><b>@User.Identity.Name</b> ( @Context.Session.GetString("Role") )</div>
+    </div>
+
+    <div class="mt-3 mb-3">
+        <a href="@Url.Action("CreateLeaveRequest", "LeaveRequest")" class="btn btn-primary">
+            + New Leave Request
+        </a>
+    </div>
+
+    <form method="get" class="row g-3 mb-4">
+
+        <div class="col-md-2">
+            <label>From</label>
+            <input type="date" name="fromDate" class="form-control"
+                   value="@Model.FromDate?.ToString("yyyy-MM-dd")" />
+        </div>
+
+        <div class="col-md-2">
+            <label>To</label>
+            <input type="date" name="toDate" class="form-control"
+                   value="@Model.ToDate?.ToString("yyyy-MM-dd")" />
+        </div>
+
+        <div class="col-md-2">
+            <label>Status</label>
+            <select asp-for="Status" class="form-control">
+                <option value="All" selected="@(Model.Status == "All")">All</option>
+                <option value="Pending" selected="@(Model.Status == "Pending")">Pending</option>
+                <option value="Approved" selected="@(Model.Status == "Approved")">Approved</option>
+                <option value="Declined" selected="@(Model.Status == "Declined")">Declined</option>
+            </select>
+        </div>
+
+        <div class="col-md-3">
+            <label>Employee Name</label>
+            <input type="text" name="employeeName" class="form-control"
+                   value="@Model.EmployeeName" />
+        </div>
+
+        <div class="col-md-2">
+            <label>Page Size</label>
+            <select name="pageSize" class="form-control">
+                <option value="5" selected="@(Model.PageSize == 5)">5</option>
+                <option value="10" selected="@(Model.PageSize == 10)">10</option>
+                <option value="20" selected="@(Model.PageSize == 20)">20</option>
+            </select>
+        </div>
+
+        <div class="col-md-1 d-flex align-items-end">
+            <button class="btn btn-dark w-100">Filter</button>
+        </div>
+    </form>
+
+    <!-- TABLE -->
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Request ID</th>
+                <th>Employee</th>
+                <th>Leave Type</th>
+                <th>
+                    <a href="?sortBy=FromDate&sortOrder=@(Model.SortOrder=="asc"?"desc":"asc")">
+                        From Date
+                    </a>
+                </th>
+                <th>To Date</th>
+                <th>Days</th>
+                <th>Status</th>
+                <th>
+                    <a href="?sortBy=SubmittedOn&sortOrder=@(Model.SortOrder=="asc"?"desc":"asc")">
+                        Submitted On
+                    </a>
+                </th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model.Requests)
+            {
+                <tr style="cursor:pointer"
+                    onclick="location.href='@Url.Action("Details", "LeaveRequest", new { id=item.LeaveRequestId })'">
+
+                    <td>@item.LeaveRequestId</td>
+                    <td>@item.Employee.FullName</td>
+                    <td>@item.LeaveType.Name</td>
+                    <td>@item.FromDate.ToString("yyyy-MM-dd")</td>
+                    <td>@item.ToDate.ToString("yyyy-MM-dd")</td>
+                    <td>@item.Days</td>
+                    <td>@item.Status</td>
+                    <td>@item.SubmittedOn.ToString("yyyy-MM-dd")</td>
+
+                    <td>
+                        @if (Context.Session.GetString("Role") == "Employee" && item.Status == "Pending")
+                        {
+                            <a href="@Url.Action("EditLeaveRequest", "LeaveRequest", new { id = item.LeaveRequestId })"
+                               class="btn btn-sm btn-warning">Edit</a>
+
+                            <form asp-action="WithdrawLeave" method="post" style="display:inline;">
+                                @Html.AntiForgeryToken()
+                                <input type="hidden" name="id" value="@item.LeaveRequestId" />
+                                <button type="submit" class="btn btn-sm btn-danger"
+                                        onclick="return confirm('Are you sure you want to withdraw this leave?');">
+                                    Withdraw
+                                </button>
+                            </form>
+                        }
+
+                        @if (Context.Session.GetString("Role") == "Manager" && item.Status == "Pending")
+                        {
+                            <button class="btn btn-sm btn-success" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#approveModal"
+                                    onclick="setRequestId(@item.LeaveRequestId)">Approve</button>
+
+                            <button class="btn btn-sm btn-danger" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#declineModal"
+                                    onclick="setRequestId(@item.LeaveRequestId)">Decline</button>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <!-- PAGINATION -->
+    <ul class="pagination">
+        @{
+            int totalPages = (int)Math.Ceiling((decimal)Model.TotalRecords / Model.PageSize);
+
+            for (int i = 1; i <= totalPages; i++)
+            {
+                <li class="page-item @(i==Model.Page?"active":"")">
+                    <a class="page-link" href="?page=@i&pageSize=@Model.PageSize">@i</a>
+                </li>
+            }
+        }
+    </ul>
+
+</div>
